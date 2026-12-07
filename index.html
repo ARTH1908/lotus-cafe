@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Lotus Cafe | Pure Veg Cafe in Kalwa, Thane</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top bar: stays at the top of the screen while scrolling -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a class="brand" href="index.html">
+                <img src="images/logo.webp" alt="The Lotus Cafe logo" width="48" height="48">
+                <span class="brand-name">The Lotus Cafe</span>
+            </a>
+            <button type="button" id="menu-button">Pages</button>
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero: headline, one line, two buttons and the cafe photo -->
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <h1>Pure veg, pure taste</h1>
+                    <p>A cosy corner in Kalwa for chai, coffee and good food with friends and family.</p>
+                    <div class="button-row">
+                        <a class="button" href="menu.html">View Menu</a>
+                        <a class="button button-light" href="https://www.google.com/maps/search/?api=1&amp;query=The+Lotus+Cafe+Shop+No+1+2+3+Post+Office+Shiv+Ashish+CHS+Kalwa+West+Budhaji+Nagar+Kalwa+Thane+Maharashtra+400605">Visit Us Today</a>
+                    </div>
+                </div>
+                <img class="photo" src="images/cafe.webp" alt="Inside The Lotus Cafe, with the lotus logo on the counter and a painted wall of Mumbai">
+            </div>
+        </section>
+
+        <!-- A few real items from the menu -->
+        <section class="section">
+            <div class="container">
+                <h2>From our menu</h2>
+                <p>A few things you can order. The full list is on the menu page.</p>
+                <div class="card-grid picks-grid">
+                    <article class="card menu-card">
+                        <div>
+                            <h3>Cheese Loaded Nachos</h3>
+                        </div>
+                        <p class="price">₹149</p>
+                    </article>
+                    <article class="card menu-card">
+                        <div>
+                            <h3>Mini Pizza Samosa</h3>
+                            <p class="category-tag">6 pcs</p>
+                        </div>
+                        <p class="price">₹119</p>
+                    </article>
+                    <article class="card menu-card">
+                        <div>
+                            <h3>Cheese Balls</h3>
+                            <p class="category-tag">6 pcs</p>
+                        </div>
+                        <p class="price">₹109</p>
+                    </article>
+                    <article class="card menu-card">
+                        <div>
+                            <h3>Spring Rolls</h3>
+                            <p class="category-tag">6 pcs</p>
+                        </div>
+                        <p class="price">₹179</p>
+                    </article>
+                    <article class="card menu-card">
+                        <div>
+                            <h3>Gold Fingers</h3>
+                        </div>
+                        <p class="price">₹119</p>
+                    </article>
+                    <a class="card view-all" href="menu.html">See the full menu</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery: replace the alt text with a short description of each photo -->
+        <section class="section section-tint">
+            <div class="container">
+                <h2>Gallery</h2>
+                <div class="gallery-grid">
+                    <img src="images/food1.webp" alt="Cheese loaded nachos at The Lotus Cafe">
+                    <img src="images/food2.webp" alt="White sauce pasta at The Lotus Cafe">
+                    <img src="images/food3.webp" alt="Mango milkshake at The Lotus Cafe">
+                    <img src="images/food4.webp" alt="Cheese balls at The Lotus Cafe">
+                </div>
+            </div>
+        </section>
+
+        <!-- Repeated call to action with hours and address -->
+        <section class="section band">
+            <div class="container">
+                <h2>Visit us</h2>
+                <p>Open from 10:30 AM to 11:30 PM.</p>
+                <p>Shop No. 1, 2 &amp; 3, Post Office Shiv Ashish CHS, Kalwa West, Budhaji Nagar, Kalwa, Thane, Maharashtra 400605</p>
+                <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=The+Lotus+Cafe+Shop+No+1+2+3+Post+Office+Shiv+Ashish+CHS+Kalwa+West+Budhaji+Nagar+Kalwa+Thane+Maharashtra+400605">Visit Us Today</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <img src="images/logo.webp" alt="The Lotus Cafe logo" width="72" height="72">
+                <p>Pure veg, pure taste.</p>
+            </div>
+            <div>
+                <h3>Address</h3>
+                <p>Shop No. 1, 2 &amp; 3, Post Office Shiv Ashish CHS, Kalwa West, Budhaji Nagar, Kalwa, Thane, Maharashtra 400605</p>
+            </div>
+            <div>
+                <h3>Hours and social</h3>
+                <p>10:30 AM to 11:30 PM</p>
+                <p><a href="https://www.instagram.com/thelotuscafe.kalwa">Instagram: @thelotuscafe.kalwa</a></p>
+            </div>
+        </div>
+        <div class="container footer-note">
+            <p>&copy; 2026 The Lotus Cafe</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

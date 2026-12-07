@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | The Lotus Cafe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top bar: stays at the top of the screen while scrolling -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a class="brand" href="index.html">
+                <img src="images/logo.webp" alt="The Lotus Cafe logo" width="48" height="48">
+                <span class="brand-name">The Lotus Cafe</span>
+            </a>
+            <button type="button" id="menu-button">Pages</button>
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html" class="active">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-heading">
+            <div class="container">
+                <h1>Our Menu</h1>
+                <p>Everything here is pure vegetarian. Pick a category to see only those items.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Choose a category</h2>
+
+                <!-- Filter buttons: script.js reads the second class name of each button -->
+                <div class="filter-bar" id="filter-bar">
+                    <button type="button" class="filter-button all active">All</button>
+                    <button type="button" class="filter-button tea">Tea and Coffee</button>
+                    <button type="button" class="filter-button cold">Cold Drinks</button>
+                    <button type="button" class="filter-button milkshakes">Milkshakes</button>
+                    <button type="button" class="filter-button snacks">Snacks</button>
+                    <button type="button" class="filter-button sandwiches">Sandwiches and Burgers</button>
+                    <button type="button" class="filter-button meals">Meals</button>
+                    <button type="button" class="filter-button desserts">Desserts</button>
+                </div>
+
+                <div class="card-grid menu-grid">
+
+                    <!-- SAMPLE ITEMS: confirm every item and price with the owner -->
+                    <!-- Tea and Coffee -->
+                    <article class="card menu-card tea">
+                        <div>
+                            <h3>Cutting Chai</h3>
+                            <p class="category-tag">Tea and Coffee</p>
+                        </div>
+                        <p class="price">₹20</p>
+                    </article>
+                    <article class="card menu-card tea">
+                        <div>
+                            <h3>Masala Chai</h3>
+                            <p class="category-tag">Tea and Coffee</p>
+                        </div>
+                        <p class="price">₹30</p>
+                    </article>
+                    <article class="card menu-card tea">
+                        <div>
+                            <h3>Filter Coffee</h3>
+                            <p class="category-tag">Tea and Coffee</p>
+                        </div>
+                        <p class="price">₹60</p>
+                    </article>
+                    <article class="card menu-card tea">
+                        <div>
+                            <h3>Cappuccino</h3>
+                            <p class="category-tag">Tea and Coffee</p>
+                        </div>
+                        <p class="price">₹100</p>
+                    </article>
+                    <article class="card menu-card tea">
+                        <div>
+                            <h3>Cold Coffee</h3>
+                            <p class="category-tag">Tea and Coffee</p>
+                        </div>
+                        <p class="price">₹120</p>
+                    </article>
+
+                    <!-- SAMPLE ITEMS: Cold Drinks -->
+                    <article class="card menu-card cold">
+                        <div>
+                            <h3>Lemon Iced Tea</h3>
+                            <p class="category-tag">Cold Drinks</p>
+                        </div>
+                        <p class="price">₹90</p>
+                    </article>
+                    <article class="card menu-card cold">
+                        <div>
+                            <h3>Virgin Mojito</h3>
+                            <p class="category-tag">Cold Drinks</p>
+                        </div>
+                        <p class="price">₹100</p>
+                    </article>
+
+                    <!-- SAMPLE ITEMS: Milkshakes (prices between 89 and 119) -->
+                    <article class="card menu-card milkshakes">
+                        <div>
+                            <h3>Banana Milkshake</h3>
+                            <p class="category-tag">Milkshakes</p>
+                        </div>
+                        <p class="price">₹89</p>
+                    </article>
+                    <article class="card menu-card milkshakes">
+                        <div>
+                            <h3>Mango Milkshake</h3>
+                            <p class="category-tag">Milkshakes</p>
+                        </div>
+                        <p class="price">₹99</p>
+                    </article>
+                    <article class="card menu-card milkshakes">
+                        <div>
+                            <h3>Strawberry Milkshake</h3>
+                            <p class="category-tag">Milkshakes</p>
+                        </div>
+                        <p class="price">₹99</p>
+                    </article>
+                    <article class="card menu-card milkshakes">
+                        <div>
+                            <h3>Chocolate Milkshake</h3>
+                            <p class="category-tag">Milkshakes</p>
+                        </div>
+                        <p class="price">₹109</p>
+                    </article>
+                    <article class="card menu-card milkshakes">
+                        <div>
+                            <h3>Butterscotch Milkshake</h3>
+                            <p class="category-tag">Milkshakes</p>
+                        </div>
+                        <p class="price">₹109</p>
+                    </article>
+                    <article class="card menu-card milkshakes">
+                        <div>
+                            <h3>Oreo Milkshake</h3>
+                            <p class="category-tag">Milkshakes</p>
+                        </div>
+                        <p class="price">₹119</p>
+                    </article>
+
+                    <!-- Snacks: the first five items are the real ones from the owner, the rest are SAMPLE -->
+                    <article class="card menu-card snacks">
+                        <div>
+                            <h3>Cheese Loaded Nachos</h3>
+                            <p class="category-tag">Snacks</p>
+                        </div>
+                        <p class="price">₹149</p>
+                    </article>
+                    <article class="card menu-card snacks">
+                        <div>
+                            <h3>Mini Pizza Samosa</h3>
+                            <p class="category-tag">Snacks, 6 pcs</p>
+                        </div>
+                        <p class="price">₹119</p>
+                    </article>
+                    <article class="card menu-card snacks">
+                        <div>
+                            <h3>Cheese Balls</h3>
+                            <p class="category-tag">Snacks, 6 pcs</p>
+                        </div>
+                        <p class="price">₹109</p>
+                    </article>
+                    <article class="card menu-card snacks">
+                        <div>
+                            <h3>Spring Rolls</h3>
+                            <p class="category-tag">Snacks, 6 pcs</p>
+                        </div>
+                        <p class="price">₹179</p>
+                    </article>
+                    <article class="card menu-card snacks">
+                        <div>
+                            <h3>Gold Fingers</h3>
+                            <p class="category-tag">Snacks</p>
+                        </div>
+                        <p class="price">₹119</p>
+                    </article>
+                    <article class="card menu-card snacks">
+                        <div>
+                            <h3>Vada Pav</h3>
+                            <p class="category-tag">Snacks</p>
+                        </div>
+                        <p class="price">₹30</p>
+                    </article>
+                    <article class="card menu-card snacks">
+                        <div>
+                            <h3>Samosa Pav</h3>
+                            <p class="category-tag">Snacks</p>
+                        </div>
+                        <p class="price">₹35</p>
+                    </article>
+                    <article class="card menu-card snacks">
+                        <div>
+                            <h3>Masala Noodles</h3>
+                            <p class="category-tag">Snacks</p>
+                        </div>
+                        <p class="price">₹80</p>
+                    </article>
+                    <article class="card menu-card snacks">
+                        <div>
+                            <h3>French Fries</h3>
+                            <p class="category-tag">Snacks</p>
+                        </div>
+                        <p class="price">₹90</p>
+                    </article>
+
+                    <!-- SAMPLE ITEMS: Sandwiches and Burgers -->
+                    <article class="card menu-card sandwiches">
+                        <div>
+                            <h3>Veg Grilled Sandwich</h3>
+                            <p class="category-tag">Sandwiches and Burgers</p>
+                        </div>
+                        <p class="price">₹90</p>
+                    </article>
+                    <article class="card menu-card sandwiches">
+                        <div>
+                            <h3>Veg Burger</h3>
+                            <p class="category-tag">Sandwiches and Burgers</p>
+                        </div>
+                        <p class="price">₹100</p>
+                    </article>
+                    <article class="card menu-card sandwiches">
+                        <div>
+                            <h3>Cheese Corn Sandwich</h3>
+                            <p class="category-tag">Sandwiches and Burgers</p>
+                        </div>
+                        <p class="price">₹110</p>
+                    </article>
+                    <article class="card menu-card sandwiches">
+                        <div>
+                            <h3>Paneer Tikka Sandwich</h3>
+                            <p class="category-tag">Sandwiches and Burgers</p>
+                        </div>
+                        <p class="price">₹130</p>
+                    </article>
+
+                    <!-- SAMPLE ITEMS: Meals -->
+                    <article class="card menu-card meals">
+                        <div>
+                            <h3>Paneer Wrap</h3>
+                            <p class="category-tag">Meals</p>
+                        </div>
+                        <p class="price">₹120</p>
+                    </article>
+                    <article class="card menu-card meals">
+                        <div>
+                            <h3>White Sauce Pasta</h3>
+                            <p class="category-tag">Meals</p>
+                        </div>
+                        <p class="price">₹160</p>
+                    </article>
+                    <article class="card menu-card meals">
+                        <div>
+                            <h3>Margherita Pizza</h3>
+                            <p class="category-tag">Meals</p>
+                        </div>
+                        <p class="price">₹180</p>
+                    </article>
+
+                    <!-- SAMPLE ITEMS: Desserts -->
+                    <article class="card menu-card desserts">
+                        <div>
+                            <h3>Chocolate Pastry</h3>
+                            <p class="category-tag">Desserts</p>
+                        </div>
+                        <p class="price">₹80</p>
+                    </article>
+                    <article class="card menu-card desserts">
+                        <div>
+                            <h3>Brownie</h3>
+                            <p class="category-tag">Desserts</p>
+                        </div>
+                        <p class="price">₹90</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <img src="images/logo.webp" alt="The Lotus Cafe logo" width="72" height="72">
+                <p>Pure veg, pure taste.</p>
+            </div>
+            <div>
+                <h3>Address</h3>
+                <p>Shop No. 1, 2 &amp; 3, Post Office Shiv Ashish CHS, Kalwa West, Budhaji Nagar, Kalwa, Thane, Maharashtra 400605</p>
+            </div>
+            <div>
+                <h3>Hours and social</h3>
+                <p>10:30 AM to 11:30 PM</p>
+                <p><a href="https://www.instagram.com/thelotuscafe.kalwa">Instagram: @thelotuscafe.kalwa</a></p>
+            </div>
+        </div>
+        <div class="container footer-note">
+            <p>&copy; 2026 The Lotus Cafe</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
